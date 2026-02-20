@@ -1,7 +1,5 @@
 <div align="center">
-  <img width="100px" align="center" alt="Project Logo" title="Project Title Logo" src="https://github.com/henriqueolivgp/CineShard/blob/main/src/web/public/logo192.png" />
-  
-  <h1 align="center">Cine Shard</h1>
+  <h1 align="center">Real State API</h1>
 </div>
 <p>
   This project is a created in university intership context.
